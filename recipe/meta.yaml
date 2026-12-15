@@ -3,7 +3,7 @@
 
 package:
   name: r-aphid
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e823bd2aeafe61eb329b3a7d4a9b26b7eadb76ed305114594900ea963d79e0e4
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
